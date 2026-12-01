@@ -20,6 +20,10 @@
         "text": "A banner shows how many people still have no car, and whether seats are missing."
       }
     },
+    "groups": {
+      "title": "Which group is it for?",
+      "intro": "Fullcar works for any group travelling together. Four cases that come up often:"
+    },
     "deleted": "30 days after the event, sign-ups are erased.",
     "accountDeleted": "Your account has been deleted."
   },
@@ -691,6 +695,144 @@
     "updates": {
       "title": "Updates",
       "body": "If what we keep or the services we use change, this page is updated first."
+    }
+  },
+  "Landing": {
+    "create": "Create an event",
+    "createNote": "Participants need no account and give no email address. The organiser gives theirs, with no password.",
+    "problemTitle": "The problem",
+    "howTitle": "How Fullcar goes about it",
+    "notDone": {
+      "title": "What Fullcar does not do",
+      "text": "Fullcar does not assign people to cars for you, sends no reminder or notification and does not handle money: everyone picks their own car, and the optional contribution to costs is shown on the car."
+    },
+    "deleted": "30 days after the event, first names, phone numbers and cars are erased.",
+    "othersTitle": "Another use?",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "wedding": {
+      "title": "Carpooling for a wedding: the guests’ cars",
+      "description": "A wedding in the middle of nowhere, guests from everywhere: one link to share, and everyone sees who drives and where seats are left. No account for guests.",
+      "crumb": "Wedding",
+      "link": "Carpooling for a wedding",
+      "heading": "Carpooling for a wedding",
+      "lede": "The venue is far from everything, guests come from all over and nobody wants to look for a taxi at 3 am. One link, and everyone sees who is driving and where seats are left.",
+      "problem": "The guests’ group chat is overflowing with “does anyone have room from Lyon?”. Messages get lost, cars leave half empty, other guests are left without a ride, and it is up to you, or a witness, to piece it all together by hand.",
+      "steps": {
+        "first": {
+          "title": "A link in the group chat or the invitation",
+          "text": "You create the event with the ceremony venue and the start time, then share the link. Guests need no account and give no email address."
+        },
+        "second": {
+          "title": "Everyone offers their car",
+          "text": "The driver gives their departure place, the time, the number of seats and their phone number, so their passengers can reach them."
+        },
+        "third": {
+          "title": "The others take a seat",
+          "text": "One tap on a free seat: you choose who gets in. A banner says how many people are still without a car."
+        },
+        "fourth": {
+          "title": "The way back has its own cars",
+          "text": "Not everyone leaves at the same time: the way there and the way back are two independent tabs of the same event."
+        },
+        "fifth": {
+          "title": "A stop along the way?",
+          "text": "With the “Meeting points” option, a driver adds places where they pick up passengers on the way there."
+        }
+      }
+    },
+    "club": {
+      "title": "Carpooling for a club, scout or association outing",
+      "description": "Match, camp, group outing: one link to send to families, everyone sees the cars and the free seats. Parents have no account to create.",
+      "crumb": "Club, scouts, association",
+      "link": "Club, scout or association outing",
+      "heading": "Carpooling for a club, scout or association outing",
+      "lede": "A tournament, a camp, an outing: about twenty people, about ten cars, and you, a volunteer. Fullcar replaces the spreadsheet and the thirty group messages with one page that everyone opens on their phone.",
+      "problem": "You chase families one by one, you keep a list up to date, and the day before you are still three seats short. Parents, for their part, want neither to install an app nor to create an account for an outing.",
+      "steps": {
+        "first": {
+          "title": "One page for the whole group",
+          "text": "The cars, the free seats and the people without a car fit on a single screen. Nothing to learn."
+        },
+        "second": {
+          "title": "Families sign up without an account",
+          "text": "A first name, an optional phone number (required for whoever drives). From one phone, a parent signs up their children and places them all at once."
+        },
+        "third": {
+          "title": "A single number to follow",
+          "text": "The banner says how many people are still without a car and whether seats are missing: you know where to follow up."
+        },
+        "fourth": {
+          "title": "You stay in charge",
+          "text": "From your organiser space, you edit the event and remove a person if needed. You find your events in “My events”."
+        },
+        "fifth": {
+          "title": "Children who need a booster seat?",
+          "text": "With the booster seat option, people are warned when a car has none left, without blocking the sign-up."
+        }
+      }
+    },
+    "ski": {
+      "title": "Carpooling for a ski weekend: who drives, who rides",
+      "description": "Several departure cities, returns at different times: one link, cars and seats visible to all, outward and return trips independent.",
+      "crumb": "Ski weekend",
+      "link": "Ski weekend",
+      "heading": "Carpooling for a ski weekend",
+      "lede": "Five cars, three departure cities, returns on Saturday evening or on Sunday after the last run. Fullcar keeps it all on one page, outward and return trips apart.",
+      "problem": "In the group chat, nobody knows who is riding with whom any more. Someone goes home on Saturday, others on Sunday, and the driver on the way there is not the one on the way back. A spreadsheet does not fit in the car, and it gets lost among the messages.",
+      "steps": {
+        "first": {
+          "title": "Each car has its departure and its time",
+          "text": "A map shows the place of the stay and the departure of each car that gave a position."
+        },
+        "second": {
+          "title": "Outward and return trips are independent",
+          "text": "Whoever drives on the way there can look for a seat on the way back: one event, two tabs."
+        },
+        "third": {
+          "title": "A meeting point on the road",
+          "text": "With the “Meeting points” option, a driver suggests a stop, with its time, where passengers join them on the way there."
+        },
+        "fourth": {
+          "title": "Costs, with no money in the tool",
+          "text": "The driver can show a contribution per passenger; the rest (toll, fuel) goes in their note. Fullcar does not handle payment."
+        },
+        "fifth": {
+          "title": "Changed phone along the way?",
+          "text": "The “personal link” and its QR code bring back your sign-ups on another device."
+        }
+      }
+    },
+    "parents": {
+      "title": "Carpooling for children: one way only, there or back",
+      "description": "Training, outing, birthday: parents drive the children, sometimes one way only, there or back. One event, no account.",
+      "crumb": "Parents and children",
+      "link": "Parents driving the children",
+      "heading": "Carpooling between parents to drive the children",
+      "lede": "You drop the children off on the way there, another parent brings them back. In Fullcar, it is one event: everyone says what they do, on the way there, on the way back, or both.",
+      "problem": "Many carpooling tools assume everyone makes the round trip. For “I drop off but I do not come back”, you have to create two events, or write it in a message that gets lost.",
+      "steps": {
+        "first": {
+          "title": "One event, two tabs",
+          "text": "“There” and “Back” are independent: placing a child on the way there does not place them on the way back. With no return trip, you untick it at creation."
+        },
+        "second": {
+          "title": "“Not concerned” is not “without a car”",
+          "text": "A parent who drops off and does not stay is not counted as without a car on the way back: the banner only counts those who are looking."
+        },
+        "third": {
+          "title": "One parent, several children",
+          "text": "From the same phone, they sign up their children and choose, on the car’s sheet, who gets in."
+        },
+        "fourth": {
+          "title": "Change the time without an account",
+          "text": "A parent who changes the time of their car has no account to open and no email to confirm."
+        },
+        "fifth": {
+          "title": "Children who need a booster seat?",
+          "text": "With the booster seat option, people are warned when a car has none left, without blocking the sign-up."
+        }
+      }
     }
   },
   "NewEvent": {
