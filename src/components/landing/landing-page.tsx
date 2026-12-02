@@ -47,6 +47,8 @@ export function LandingPage({ usage }: { usage: Usage }) {
       <nav aria-label={t("breadcrumb")}>
         <ol role="list" className="flex flex-wrap items-center gap-x-1.5 text-xs text-muted-foreground">
           <li className="flex items-center gap-1.5">
+            {/* Not prefetched, as everywhere else: no page asks for the home page before a tap on it
+                (contact-footer.tsx). The links to the pages by use are, being the way in to them. */}
             <Link
               href="/"
               prefetch={false}

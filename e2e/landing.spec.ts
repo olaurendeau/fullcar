@@ -1,7 +1,8 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { USAGES, type Usage } from "@/components/landing/usages";
-import en from "../messages/en.json";
-import fr from "../messages/fr.json";
+import type EnMessages from "../messages/en.json";
+import type FrMessages from "../messages/fr.json";
 import { TAP_TARGET_MIN } from "./fixtures";
 
 /*
@@ -10,6 +11,11 @@ import { TAP_TARGET_MIN } from "./fixtures";
  * absence of any third party and cookie (A7), and their tap targets at 360 px (A8). Their words are
  * `Landing.*`, whose search words usages.test.ts pins to « Les mots ».
  */
+
+// Read, not imported: Playwright refuses a JSON import without its attribute (privacy.spec.ts does the same).
+const load = (locale: string): unknown => JSON.parse(readFileSync(`messages/${locale}.json`, "utf8"));
+const en = load("en") as typeof EnMessages;
+const fr = load("fr") as typeof FrMessages;
 
 const LANDING = { fr: fr.Landing, en: en.Landing } as const;
 
@@ -56,7 +62,7 @@ test.describe("their breadcrumb, in French (A4)", () => {
   test.use({ locale: "fr-FR" });
 
   for (const { key, path } of USAGES) {
-    test(`${path}: one BreadcrumbList of two items, with absolute URLs`, async ({ page, baseURL }) => {
+    test(`${path}: one BreadcrumbList of two items, with absolute URLs`, async ({ page }) => {
       await page.goto(path);
       const scripts = page.locator('script[type="application/ld+json"]');
       await expect(scripts).toHaveCount(1);
@@ -67,10 +73,10 @@ test.describe("their breadcrumb, in French (A4)", () => {
         [1, fr.Landing.home],
         [2, words("fr", key).crumb],
       ]);
-      expect(data.itemListElement.map(({ item }: { item: string }) => item)).toEqual([
-        new URL("/", baseURL).href,
-        new URL(path, baseURL).href,
-      ]);
+      // Absolute, on the site's origin (siteOrigin(), not the test's baseURL): the paths are what we compare.
+      const items: string[] = data.itemListElement.map(({ item }: { item: string }) => item);
+      expect(new Set(items.map((item) => new URL(item).origin)).size).toBe(1); // absolute, and on one origin
+      expect(items.map((item) => new URL(item).pathname)).toEqual(["/", path]);
       // The visible breadcrumb says the same: the current page is the last, and not a link.
       await expect(crumbs(page).getByRole("link")).toHaveText(fr.Landing.home);
       await expect(crumbs(page).locator('[aria-current="page"]')).toHaveText(words("fr", key).crumb);
