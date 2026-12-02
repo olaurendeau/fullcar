@@ -1,4 +1,5 @@
 import type { APIRequestContext, Page } from "@playwright/test";
+import { USAGES } from "@/components/landing/usages";
 import { expect, test } from "./fixtures";
 
 /*
@@ -35,20 +36,32 @@ test("/robots.txt keeps crawlers out of /monitoring only, not of the events, and
   expect(new URL(sitemap[0]).pathname).toBe("/sitemap.xml");
 });
 
-test("/sitemap.xml lists the home page and the creation form, and no event", async ({ request, seededEvent }) => {
+test("/sitemap.xml lists the public pages and the four pages by use, and no event", async ({
+  request,
+  seededEvent,
+}) => {
   const urls = await sitemapUrls(request);
-  expect(urls.map((url) => new URL(url).pathname)).toEqual(["/", "/nouveau", "/confidentialite"]);
+  expect(urls.map((url) => new URL(url).pathname)).toEqual([
+    "/",
+    "/nouveau",
+    "/confidentialite",
+    "/covoiturage-mariage",
+    "/covoiturage-sortie-scouts-club",
+    "/covoiturage-week-end-ski",
+    "/covoiturage-parents-enfants",
+  ]);
   // An event exists while the sitemap is read: none of its pages is listed.
   expect(urls.filter((url) => url.includes("/e/") || url.includes(seededEvent.id)).length).toBe(0);
 });
 
-for (const path of ["/", "/nouveau"]) {
+for (const path of ["/", "/nouveau", ...USAGES.map((usage) => usage.path)]) {
   test(`${path} names as canonical its own URL, the one the sitemap lists, and has no X-Robots-Tag`, async ({
     page,
     request,
   }) => {
     const response = await page.goto(path);
     expect(response?.headers()["x-robots-tag"]).toBeUndefined();
+    await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
     await expect(canonical(page)).toHaveCount(1);
     // Normalised: Next writes the home page's without its trailing slash, the same URL.
     const href = new URL((await canonical(page).getAttribute("href")) ?? "").href;

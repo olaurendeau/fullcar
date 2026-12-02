@@ -12,6 +12,10 @@ describe("sitemap (#412)", () => {
       { url: "https://fullcar.example/" },
       { url: "https://fullcar.example/nouveau" },
       { url: "https://fullcar.example/confidentialite" },
+      { url: "https://fullcar.example/covoiturage-mariage" },
+      { url: "https://fullcar.example/covoiturage-sortie-scouts-club" },
+      { url: "https://fullcar.example/covoiturage-week-end-ski" },
+      { url: "https://fullcar.example/covoiturage-parents-enfants" },
     ]);
   });
 
@@ -27,6 +31,10 @@ describe("sitemap (#412)", () => {
       "http://localhost:3000/",
       "http://localhost:3000/nouveau",
       "http://localhost:3000/confidentialite",
+      "http://localhost:3000/covoiturage-mariage",
+      "http://localhost:3000/covoiturage-sortie-scouts-club",
+      "http://localhost:3000/covoiturage-week-end-ski",
+      "http://localhost:3000/covoiturage-parents-enfants",
     ]);
   });
 });
