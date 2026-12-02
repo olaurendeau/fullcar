@@ -77,7 +77,7 @@ const FORBIDDEN = {
   en: /free of charge|for free|notification|reminder|payment/i,
 } as const;
 
-const COMPETITORS = ["BlaBlaCar", "Mobicoop", "Karos", "Klaxit"];
+const COMPETITORS = ["BlaBlaCar", "Mobicoop", "Karos", "Klaxit", "Covievent", "Covoitribu"];
 
 /** Every message of `Landing` and of `Home.groups`, by full key. */
 function wording(locale: keyof typeof LOCALES): Array<[string, string]> {
@@ -143,6 +143,13 @@ describe("what a search engine reads, in French (A1, A3)", () => {
   it.each(USAGES.map(({ key }) => key))("%s: title at most 60 characters, description at most 155", (usage) => {
     expect([...(message(fr, `Landing.${usage}.title`) as string)].length).toBeLessThanOrEqual(60);
     expect([...(message(fr, `Landing.${usage}.description`) as string)].length).toBeLessThanOrEqual(155);
+  });
+});
+
+describe("what a search engine reads, in English (A1)", () => {
+  it.each(USAGES.map(({ key }) => key))("%s: title at most 60 characters, description at most 155", (usage) => {
+    expect([...(message(en, `Landing.${usage}.title`) as string)].length).toBeLessThanOrEqual(60);
+    expect([...(message(en, `Landing.${usage}.description`) as string)].length).toBeLessThanOrEqual(155);
   });
 });
 
