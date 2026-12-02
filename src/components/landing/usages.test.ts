@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { flattenKeys } from "@/i18n/keys";
 import en from "../../../messages/en.json";
 import fr from "../../../messages/fr.json";
+import { publicPaths } from "@/app/site";
 import { STEPS, USAGES } from "./usages";
 
 const LOCALES = { fr, en } as const;
@@ -100,6 +101,12 @@ describe("the pages by use: their paths (seo-landing-pages)", () => {
       expect(path).toMatch(/^\/[a-z-]+$/);
       expect(path.startsWith("/e/")).toBe(false);
     }
+  });
+
+  it("are all public paths, listed in the sitemap after /confidentialite, in the order of USAGES", () => {
+    for (const { path } of USAGES) expect(publicPaths as readonly string[]).toContain(path);
+    expect(publicPaths.slice(-USAGES.length)).toEqual(USAGES.map(({ path }) => path));
+    expect(publicPaths[publicPaths.length - USAGES.length - 1]).toBe("/confidentialite");
   });
 
   it("keeps the order of « Les mots » and five points per use", () => {
