@@ -20,6 +20,10 @@
         "text": "Un bandeau dit combien de personnes sont encore sans voiture, et s’il manque des places."
       }
     },
+    "groups": {
+      "title": "Pour quel groupe ?",
+      "intro": "Fullcar sert à tous les groupes qui se déplacent ensemble. Quatre cas qui reviennent souvent :"
+    },
     "deleted": "30 jours après l’événement, les inscriptions sont effacées.",
     "accountDeleted": "Votre compte a été supprimé."
   },
@@ -724,6 +728,144 @@
     "updates": {
       "title": "Mise à jour",
       "body": "Si ce que nous gardons ou les services que nous utilisons changent, cette page est mise à jour avant."
+    }
+  },
+  "Landing": {
+    "create": "Créer un événement",
+    "createNote": "Les participants n’ont ni compte ni adresse e-mail à donner. L’organisateur indique la sienne, sans mot de passe.",
+    "problemTitle": "Le problème",
+    "howTitle": "Comment Fullcar s’y prend",
+    "notDone": {
+      "title": "Ce que Fullcar ne fait pas",
+      "text": "Fullcar ne répartit pas les gens dans les voitures à votre place, n’envoie ni rappel ni notification et ne gère pas l’argent : chacun choisit sa voiture, et la participation aux frais, facultative, s’affiche sur la voiture."
+    },
+    "deleted": "30 jours après l’événement, les prénoms, les numéros et les voitures sont effacés.",
+    "othersTitle": "Un autre usage ?",
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane",
+    "wedding": {
+      "title": "Covoiturage pour un mariage : les voitures des invités",
+      "description": "Un mariage loin de tout, des invités de partout : un lien à partager, et chacun voit qui conduit et où il reste des places. Sans compte pour les invités.",
+      "crumb": "Mariage",
+      "link": "Covoiturage pour un mariage",
+      "heading": "Covoiturage pour un mariage",
+      "lede": "Le lieu est loin de tout, les invités viennent de partout et personne ne veut chercher un taxi à 3 h du matin. Un seul lien, et tout le monde voit qui conduit et où il reste des places.",
+      "problem": "Le groupe des invités déborde de « quelqu’un a de la place depuis Lyon ? ». Les messages se perdent, des voitures partent à moitié vides, d’autres invités restent sans solution, et c’est à vous, ou à un témoin, de tout recouper à la main.",
+      "steps": {
+        "first": {
+          "title": "Un lien dans le groupe ou le faire-part",
+          "text": "Vous créez l’événement avec le lieu de la cérémonie et l’heure de début, puis vous partagez le lien. Les invités n’ont ni compte ni adresse e-mail à donner."
+        },
+        "second": {
+          "title": "Chacun propose sa voiture",
+          "text": "Le conducteur indique son lieu de départ, l’heure, le nombre de places et son numéro, pour que ses passagers puissent le joindre."
+        },
+        "third": {
+          "title": "Les autres prennent une place",
+          "text": "Un tap sur une place libre : on choisit qui monte. Un bandeau dit combien de personnes sont encore sans voiture."
+        },
+        "fourth": {
+          "title": "Le retour a ses propres voitures",
+          "text": "On ne repart pas tous à la même heure : l’aller et le retour sont deux onglets indépendants du même événement."
+        },
+        "fifth": {
+          "title": "Un arrêt sur la route ?",
+          "text": "Avec l’option « Points de RDV », un conducteur ajoute des points où il prend des passagers à l’aller."
+        }
+      }
+    },
+    "club": {
+      "title": "Covoiturage pour une sortie de club, scouts, association",
+      "description": "Match, camp, sortie de groupe : un lien à envoyer aux familles, chacun voit les voitures et les places libres. Les parents n’ont aucun compte à créer.",
+      "crumb": "Club, scouts, association",
+      "link": "Sortie de club, de scouts ou d’association",
+      "heading": "Covoiturage pour une sortie de club, de scouts ou d’association",
+      "lede": "Un tournoi, un camp, une sortie : une vingtaine de personnes, une dizaine de voitures, et vous qui êtes bénévole. Fullcar remplace le tableur et les trente messages du groupe par une page que chacun ouvre sur son téléphone.",
+      "problem": "Vous relancez les familles une à une, vous tenez une liste à jour, et la veille il manque encore trois places. Les parents, eux, ne veulent ni installer une application ni créer un compte pour une sortie.",
+      "steps": {
+        "first": {
+          "title": "Une page pour tout le groupe",
+          "text": "Les voitures, les places libres et les personnes sans voiture tiennent sur un seul écran. Rien à apprendre."
+        },
+        "second": {
+          "title": "Les familles s’inscrivent sans compte",
+          "text": "Un prénom, un numéro facultatif (obligatoire pour qui conduit). Depuis un même téléphone, un parent inscrit ses enfants et les place d’un coup."
+        },
+        "third": {
+          "title": "Un seul chiffre à suivre",
+          "text": "Le bandeau dit combien de personnes restent sans voiture et s’il manque des places : vous savez où relancer."
+        },
+        "fourth": {
+          "title": "Vous gardez la main",
+          "text": "Depuis votre espace organisateur, vous modifiez l’événement et retirez une personne si besoin. Vous retrouvez vos événements dans « Mes événements »."
+        },
+        "fifth": {
+          "title": "Des enfants à rehausseur ?",
+          "text": "Avec l’option rehausseurs, on prévient quand une voiture n’en a plus de libre, sans bloquer l’inscription."
+        }
+      }
+    },
+    "ski": {
+      "title": "Covoiturage pour un week-end au ski : qui conduit, qui monte",
+      "description": "Plusieurs villes de départ, des retours à des heures différentes : un lien, des voitures et des places visibles de tous, aller et retour indépendants.",
+      "crumb": "Week-end au ski",
+      "link": "Week-end au ski",
+      "heading": "Covoiturage pour un week-end au ski",
+      "lede": "Cinq voitures, trois villes de départ, des retours le samedi soir ou le dimanche après la dernière descente. Fullcar garde tout sur une page, aller et retour séparés.",
+      "problem": "Dans le groupe, plus personne ne sait qui monte avec qui. Quelqu’un rentre le samedi, d’autres le dimanche, et le conducteur de l’aller n’est pas celui du retour. Un tableur ne tient pas dans la voiture, et il se perd au milieu des messages.",
+      "steps": {
+        "first": {
+          "title": "Chaque voiture a son départ et son heure",
+          "text": "Une carte montre le lieu du séjour et le départ de chaque voiture qui a indiqué une position."
+        },
+        "second": {
+          "title": "Aller et retour indépendants",
+          "text": "Celui qui conduit à l’aller peut chercher une place au retour : un même événement, deux onglets."
+        },
+        "third": {
+          "title": "Un point de rendez-vous sur la route",
+          "text": "Avec l’option « Points de RDV », un conducteur propose un arrêt, avec son heure, où des passagers le rejoignent à l’aller."
+        },
+        "fourth": {
+          "title": "Les frais, sans argent dans l’outil",
+          "text": "Le conducteur peut afficher une participation par passager ; le reste (péage, essence) va dans sa note. Fullcar ne gère pas le paiement."
+        },
+        "fifth": {
+          "title": "Un téléphone changé en route ?",
+          "text": "Le « lien perso » et son QR code retrouvent vos inscriptions sur un autre appareil."
+        }
+      }
+    },
+    "parents": {
+      "title": "Covoiturage des enfants : aller seulement, retour seulement",
+      "description": "Entraînement, sortie, anniversaire : des parents conduisent les enfants, parfois à l’aller seulement ou au retour seulement. Un événement, sans compte.",
+      "crumb": "Parents et enfants",
+      "link": "Parents qui conduisent les enfants",
+      "heading": "Covoiturage entre parents pour conduire les enfants",
+      "lede": "Vous déposez les enfants à l’aller, un autre parent les ramène. Dans Fullcar, c’est un seul événement : chacun dit ce qu’il fait, à l’aller, au retour, ou les deux.",
+      "problem": "Beaucoup d’outils de covoiturage supposent que tout le monde fait l’aller-retour. Pour « je dépose mais je ne reviens pas », il faut créer deux événements, ou l’écrire dans un message qui se perd.",
+      "steps": {
+        "first": {
+          "title": "Un événement, deux onglets",
+          "text": "« Aller » et « Retour » sont indépendants : placer un enfant à l’aller ne le place pas au retour. Sans retour, vous le décochez à la création."
+        },
+        "second": {
+          "title": "« Pas concerné » n’est pas « sans voiture »",
+          "text": "Le parent qui dépose et ne reste pas n’est pas compté sans voiture au retour : le bandeau ne compte que ceux qui cherchent."
+        },
+        "third": {
+          "title": "Un parent, plusieurs enfants",
+          "text": "Depuis le même téléphone, il inscrit ses enfants et choisit, sur la feuille de la voiture, qui y monte."
+        },
+        "fourth": {
+          "title": "Changer d’horaire sans compte",
+          "text": "Un parent qui modifie l’heure de sa voiture n’a ni compte à ouvrir ni e-mail à confirmer."
+        },
+        "fifth": {
+          "title": "Des enfants à rehausseur ?",
+          "text": "Avec l’option rehausseurs, on prévient quand une voiture n’en a plus de libre, sans bloquer l’inscription."
+        }
+      }
     }
   },
   "NewEvent": {
